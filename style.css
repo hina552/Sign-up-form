@@ -1,0 +1,213 @@
+@font-face {
+    font-family: 'Norse';
+    src: url('fonts/Norse-Bold.woff2') format('woff2'),
+        url('fonts/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+/* 1. Register the Regular Variable Font */
+@font-face {
+  font-family: 'Roboto';
+  src: url('fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype-variations');
+  font-weight: 100 900; /* Tells CSS this file handles all weights */
+  font-style: normal;
+}
+
+/* 2. Register the Italic Variable Font */
+@font-face {
+  font-family: 'Roboto';
+  src: url('fonts/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype-variations');
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 90%;
+}
+body{
+    font-family: "Roboto";
+    background-color:rgba(210, 214, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    max-height: 100vh;
+    overflow: hidden;
+}
+main{
+    display: flex;
+    min-height: 100vh;
+    width: min(80%, 1200px);
+    background-color: white;
+
+
+   
+
+}
+#right-side p, #right-side button{
+    margin-left: 20px;
+
+}
+
+#left-side{
+    width: 45vw;
+    position: relative;
+
+}
+#logo{
+    
+    width: 80px;
+    height: auto;
+   
+}
+.logo-section h1{
+    font-family: "Norse";
+    font-weight: bold;
+    color: white;
+    font-size: 6rem;
+   
+
+}
+.logo-section{
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    padding: 10px 0;
+
+}
+#left-side #bg{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+   
+}
+p.credit{
+    color: white;
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.8rem;
+    text-align: center;
+
+    
+}
+#right-side{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: calc(100vw - 35vw);    
+    max-height: 100vh;
+    padding: 2rem 0;
+}
+p span{
+    display: block;
+}
+#right-side p{
+    font-size: 1.3rem;
+    font-weight: bold;
+    line-height: 1.3;
+    max-inline-size: 60ch;
+}
+.first-p{
+    margin-bottom: 20px;
+    margin-top: 2rem;
+}
+h2{
+    margin-bottom:2rem ;
+    padding-top: 2rem;
+}
+form{
+
+  --logo-section-height: 126.95px;
+  position: sticky;
+  top: calc(15% + var(--logo-section-height));
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+    }
+
+#form-area{
+    padding-bottom: 1em;
+    margin-bottom: 1em;
+   padding-left: 20px;
+ box-shadow: 0 -2px 9px -6px rgba(0, 0, 0, 0.4), 
+              0  8px 10px -6px rgba(0, 0, 0, 0.4); 
+    width: 100%;
+
+}
+#form-area *{
+        padding-right: 20px;
+
+}
+.row{
+    display: flex;
+    gap: 20px;
+}
+label{
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight:500;
+    color: rgb(102, 102, 102);
+    margin-bottom: 5px;
+}
+button{
+background-color: #c6ca1c;
+padding: 0.8rem 2.3rem;
+border-radius: 5px;
+width:fit-content;
+color: white;
+font-weight: bold;
+margin-bottom: 2rem;
+border: none;
+font-size: 1.2rem;
+}
+
+    input{
+        width: 100%;
+        padding: 8px 10px;
+        border-radius: 10px;
+        min-width: 0;
+        margin-bottom: 16px;
+        border: 1px solid #E5E7EB;
+    }
+    input[type="password"]:invalid{
+        border: 1px solid red;
+    }
+    input:focus{
+        border: 1px solid blue;
+        box-shadow: 5px 5px 5px grey;
+    }
+    .field{
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+
+    }
+    p#log-p{
+        font-size: 1rem;
+        font-weight: normal;
+        margin-top: 0;
+    }
+    a{
+        text-decoration: none;
+        color:#c6ca1c;
+        font-weight: bold;
+
+    }
+
+    
+    
