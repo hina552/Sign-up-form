@@ -1,27 +1,14 @@
-# Sign-up Form (HTML & CSS)
+**Odin Sign-Up: Rebuilt with Grid**
 
-A sign-up form layout built as part of The Odin Project curriculum.
-This project focuses on HTML structure, CSS layout, and form styling.
+This is a new version of the last project. the first one was held together by complex calc() math and "eyeballed" alignment. It worked, but it was brittle.
 
-## Features
-- Semantic HTML
-- Custom fonts with `@font-face`
-- Styled form inputs and buttons
-- Native HTML form validation
-- Visual feedback using `:focus` and `:invalid`
+This refactor replaces those hacks with CSS Grid and Subgrid. Now, the sidebar and the form share the same layout logic, so they stay perfectly aligned without me having to guess pixel values.
 
-## Layout Notes
-To reproduce the visual intersection between the logo section and the form,
-i used `position: sticky` was used as a temporary layout workaround in order to use `calc()` to align the form relative to the logo ribbon.
+**What’s New:**
 
-This approach will be improved later using CSS Grid and more advanced layout techniques.
+**Subgrid:** The logo section and the form are now "linked" If one moves, the other follows.
 
-## Technologies Used
-- HTML5
-- CSS3 (Flexbox, positioning, pseudo-classes, `calc()`)
+**Fluid Text:**Used clamp() so the typography scales smoothly between phone and desktop.
 
-## Limitations
-- Not responsive (mobile not covered yet)
-## Credits
-Background image from Unsplash  
-Fonts used for educational purposes
+**responsive Fixes:** i Used minmax(0, 1fr) to stop the inputs from breaking the layout when the screen gets tiny now it shrinks when the viewport changes.
+

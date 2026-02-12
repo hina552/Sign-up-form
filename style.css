@@ -6,15 +6,15 @@
     font-style: normal;
     font-display: swap;
 }
-/* 1. Register the Regular Variable Font */
+
 @font-face {
   font-family: 'Roboto';
   src: url('fonts/Roboto-VariableFont_wdth,wght.ttf') format('truetype-variations');
-  font-weight: 100 900; /* Tells CSS this file handles all weights */
+  font-weight: 100 900; 
   font-style: normal;
 }
 
-/* 2. Register the Italic Variable Font */
+
 @font-face {
   font-family: 'Roboto';
   src: url('fonts/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype-variations');
@@ -28,186 +28,173 @@
     box-sizing: border-box;
 }
 html{
-    font-size: 90%;
+    font-size: clamp(14px, 1vw + 0.5rem, 16px);
+
 }
 body{
     font-family: "Roboto";
-    background-color:rgba(210, 214, 0, 0.7);
+   min-height: 100vh;
     display: flex;
-    justify-content: center;
-    max-height: 100vh;
-    overflow: hidden;
+    justify-content: center ;
+    background-color: rgba(210, 214, 0, 0.5);
 }
 main{
-    display: flex;
-    min-height: 100vh;
-    width: min(80%, 1200px);
+    width: 80%;
+    display: grid;
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
     background-color: white;
-
-
    
 
 }
-#right-side p, #right-side button{
-    margin-left: 20px;
-
-}
-
 #left-side{
-    width: 45vw;
-    position: relative;
+    grid-column: 1/2;
+    grid-row: 1/-1;
+    display: grid;
+    grid-template-rows: subgrid;
+    background-image: url(images/background-image.jpg);
+    background-size: cover;
+    background-position: center;
+    padding-top: 6em;
+}
 
-}
-#logo{
-    
-    width: 80px;
-    height: auto;
-   
-}
-.logo-section h1{
-    font-family: "Norse";
-    font-weight: bold;
-    color: white;
-    font-size: 6rem;
-   
 
+#right-side{
+    grid-column: 2 / 3;
+    grid-row: 1/-1;
+    display: grid;
+    grid-template-rows: subgrid;
+    padding: 4em 0 4em 0;
 }
+
+.para-section, .log-in{
+    padding: 0 1em ;
+}
+
 .logo-section{
-    position: absolute;
-    top: 15%;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 3;
+    grid-row: 1/2;
+    grid-column: 1/2;
     display: flex;
     justify-content: center;
     align-items: center;
     background-color: rgba(0, 0, 0, 0.6);
-    width: 100%;
-    padding: 10px 0;
-
+    padding: 0.5em;
+   max-width: 100%;
+   min-width: 0;
 }
-#left-side #bg{
-    width: 100%;
-    height: 100vh;
-    object-fit: cover;
-   
-}
-p.credit{
-    color: white;
-    position: absolute;
-    bottom: 15px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 0.8rem;
-    text-align: center;
-
-    
-}
-#right-side{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: calc(100vw - 35vw);    
-    max-height: 100vh;
-    padding: 2rem 0;
-}
-p span{
-    display: block;
-}
-#right-side p{
-    font-size: 1.3rem;
+.para-section{
+    grid-row: 1/2;
     font-weight: bold;
-    line-height: 1.3;
-    max-inline-size: 60ch;
+    font-size: 0.9rem;
 }
-.first-p{
-    margin-bottom: 20px;
-    margin-top: 2rem;
-}
-h2{
-    margin-bottom:2rem ;
-    padding-top: 2rem;
+ 
+#centered-p{
+    margin-top: 1em;
 }
 form{
-
-  --logo-section-height: 126.95px;
-  position: sticky;
-  top: calc(15% + var(--logo-section-height));
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    margin-top: 20px;
-    }
-
-#form-area{
-    padding-bottom: 1em;
-    margin-bottom: 1em;
-   padding-left: 20px;
- box-shadow: 0 -2px 9px -6px rgba(0, 0, 0, 0.4), 
+    grid-row: 2/3;
+}
+.form-area{
+    box-shadow: 0 -2px 9px -6px rgba(0, 0, 0, 0.7), 
               0  8px 10px -6px rgba(0, 0, 0, 0.4); 
+    padding: 1em;
     width: 100%;
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.5em;
+    padding: 1.5em;
+              
+}
+
+.log-in{
+    grid-row: 3/4;
+    font-size: 0.8em;
+}
+.log-in a{
+    color: #dfe24c;
+}
+#logo{
+    width: 60px;
+    height: auto;
+}
+.logo-section h1{
+    font-size: 4rem;
+    font-family: "Norse";
+    font-weight: bold;
+    color: white;
+}
+p.credit{
+    text-align: center;
+    grid-row: 3/ 4;
+    align-self: end;
+    color: white;
+    font-size: 0.6rem;
+    padding-bottom: 1em;
 
 }
-#form-area *{
-        padding-right: 20px;
+.credit a, .log-in a{
+    color:rgb(210, 214, 0);
+    text-decoration: none;
+    font-weight: bold;
 
 }
-.row{
-    display: flex;
-    gap: 20px;
-}
+   
 label{
     display: block;
     text-transform: uppercase;
-    font-size: 0.9rem;
-    font-weight:500;
-    color: rgb(102, 102, 102);
-    margin-bottom: 5px;
+    font-size: 0.7rem;
+    color: rgb(70, 69, 69);
+    
+}
+input{
+    border-radius: 4px;
+    padding: 0.3em;
+    border: 1px solid rgba(211, 209, 209, 0.7);
+    width: 100%;
+}
+ form h2{
+    grid-row: 1/2;
+    grid-column: 1/3;
+    font-size: 1.3em;
+}
+.one{
+    grid-row: 2/3;
+    
+}
+.two{
+    grid-row: 3/4;
+}
+.three{
+    grid-row: 4/5;
+}
+.row{
+    grid-column: 1/3;
+    display: grid;
+    grid-template-columns: subgrid;
 }
 button{
-background-color: #c6ca1c;
-padding: 0.8rem 2.3rem;
-border-radius: 5px;
-width:fit-content;
-color: white;
-font-weight: bold;
-margin-bottom: 2rem;
-border: none;
-font-size: 1.2rem;
+    margin: 2em 0 0 1em;
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: bold;
+    color: white;
+    background-color: #9baa0f;
+    padding: 0.7em 1.5em;
+    font-size: 0.9rem;
+    width: auto;
+    border-radius: 7px;
+    border: none;
 }
-
-    input{
-        width: 100%;
-        padding: 8px 10px;
-        border-radius: 10px;
-        min-width: 0;
-        margin-bottom: 16px;
-        border: 1px solid #E5E7EB;
-    }
-    input[type="password"]:invalid{
+ input[type="password"]:invalid{
         border: 1px solid red;
     }
     input:focus{
+        outline: none;
         border: 1px solid blue;
-        box-shadow: 5px 5px 5px grey;
-    }
-    .field{
-        display: flex;
-        flex-direction: column;
-        flex: 1;
-
-    }
-    p#log-p{
-        font-size: 1rem;
-        font-weight: normal;
-        margin-top: 0;
-    }
-    a{
-        text-decoration: none;
-        color:#c6ca1c;
-        font-weight: bold;
-
-    }
-
+        box-shadow: 5px 5px 5px rgba(128, 128, 128, 0.4);
     
+    }
     
+
+
