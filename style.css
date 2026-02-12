@@ -152,6 +152,7 @@ input{
     padding: 0.3em;
     border: 1px solid rgba(211, 209, 209, 0.7);
     width: 100%;
+    min-width: 0;
 }
  form h2{
     grid-row: 1/2;
